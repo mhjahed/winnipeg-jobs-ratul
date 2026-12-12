@@ -1,0 +1,515 @@
+{
+  "bestFit": [
+    {
+      "id": "best-01-walmart-can-stocking-1-team-associate-r-2640",
+      "priority": 1,
+      "fitLabel": "Strong fit",
+      "sector": "Retail / stocking",
+      "employer": "Walmart",
+      "role": "(CAN) Stocking 1 Team Associate (R-2640518)",
+      "employerRole": "Walmart — (CAN) Stocking 1 Team Associate (R-2640518)",
+      "status": "Official posting page displayed Apply/Save when checked; posted 2026-09-09. Recheck the application page before applying.",
+      "location": "3655 Portage Ave, Unicity Mall, Winnipeg, MB R3K 2G6",
+      "requirements": "Regular/permanent; shifts may include mornings, afternoons, evenings and nights. No minimum qualifications listed. Posted starting rate: $16.15/hr.",
+      "fit": "Strong transfer from stock procedures, busy-shift staff coordination, customer service and cleanliness/safety routines. No Canadian retail-stockroom experience is claimed.",
+      "url": "https://careers.walmart.ca/job/winnipeg/can-stocking-1-team-associate/4853/100415092048"
+    },
+    {
+      "id": "best-02-walmart-can-deli-bakery-team-associate-r-266",
+      "priority": 2,
+      "fitLabel": "Strong fit",
+      "sector": "Retail / food service",
+      "employer": "Walmart",
+      "role": "(CAN) Deli Bakery Team Associate (R-2666788)",
+      "employerRole": "Walmart — (CAN) Deli Bakery Team Associate (R-2666788)",
+      "status": "Official posting page displayed Apply/Save when checked; posted 2026-10-03. Recheck before applying.",
+      "location": "1665 Kenaston Blvd, Winnipeg, MB R3P 2M4",
+      "requirements": "Regular/permanent; shifts may include mornings, afternoons, evenings and nights. No minimum qualifications listed. Posted starting rate: $16.85/hr. Posting includes customer orders, stocking/rotation and food-handling standards.",
+      "fit": "Restaurant-service overlap: customer orders, POS, busy shifts, cleanliness and food-safety procedures. Do not claim deli/bakery equipment experience or Food Safety Level 1 certification.",
+      "url": "https://careers.walmart.ca/job/winnipeg/can-deli-bakery-team-associate/4853/101503515168"
+    },
+    {
+      "id": "best-03-save-on-foods-grocery-clerk-northgate-postin",
+      "priority": 3,
+      "fitLabel": "Strong fit; live posting to verify",
+      "sector": "Grocery / supermarket",
+      "employer": "Save-On-Foods",
+      "role": "Grocery Clerk (Northgate), posting R-00041940",
+      "employerRole": "Save-On-Foods — Grocery Clerk (Northgate), posting R-00041940",
+      "status": "Official Workday application flow is accessible; no closing date was captured. Confirm the posting is still accepting applications.",
+      "location": "Northgate Mall, 1399 McPhillips St, Winnipeg, MB R2V 3C4",
+      "requirements": "Retail customer-service experience is an asset, not stated as mandatory. Morning availability preferred; shifts start at 6:00 a.m. Duties include register, customer inquiries, stocking/presentation and cleaning the work area.",
+      "fit": "Good match for POS accuracy, customer service, stock procedures and cleanliness/safety routines. Grocery merchandising experience is not claimed.",
+      "url": "https://pfg.wd3.myworkdayjobs.com/en-US/saveonfoodscareers/job/Northgate---Winnipeg-MB/Grocery-Clerk_R-00041940/apply/autofillWithResume"
+    },
+    {
+      "id": "best-04-loblaw-companies-warehouse-person-part-time-",
+      "priority": 4,
+      "fitLabel": "Strong fit; confirm current vacancy",
+      "sector": "Warehouse / distribution",
+      "employer": "Loblaw Companies",
+      "role": "Warehouse Person / Part-Time Warehouse Assembler (Winnipeg Distribution Centre)",
+      "employerRole": "Loblaw Companies — Warehouse Person / Part-Time Warehouse Assembler (Winnipeg Distribution Centre)",
+      "status": "Official Loblaw career page describes this as an existing vacancy and provides an Apply route. Recheck that it remains live.",
+      "location": "1263 Pacific Ave, Winnipeg, MB R3E 2T4",
+      "requirements": "Part-time regular role; posting says 5-day paid training includes pallet-jack certification. Shift starts around 8:30 a.m.; five days per week, including weekend availability. Requires repeated lifting in a timed environment, CSA-approved footwear, and work in temperature-controlled areas from about 5°C to −40°C. 18+ applicants may need a criminal background check.",
+      "fit": "Transferable experience: following stock/cash procedures, accuracy, team coordination and clean/safe work routines. No pallet-jack, freezer-warehouse or distribution-centre experience is claimed; check physical and schedule requirements before applying.",
+      "url": "https://careers.loblaw.ca/warehouse-person/job/PAF-LCL-11F703A4-272B-49D3-AB5D-D48E8AC1B292_7634_1767625202_0"
+    },
+    {
+      "id": "best-05-safeway-overnight-grocery-clerk-marion-braem",
+      "priority": 5,
+      "fitLabel": "Good fit; overnight availability required",
+      "sector": "Grocery / overnight stocking",
+      "employer": "Safeway",
+      "role": "Overnight Grocery Clerk (Marion & Braemar, requisition 190417)",
+      "employerRole": "Safeway — Overnight Grocery Clerk (Marion & Braemar, requisition 190417)",
+      "status": "Official employer posting appeared in search; page status could not be confirmed by direct fetch. Open the employer posting and verify it is still accepting applications.",
+      "location": "Marion & Braemar Safeway, 285 Marion St, Winnipeg, MB R2H 0T8",
+      "requirements": "Part-time overnight; must be available between 11:00 p.m. and 8:00 a.m., Sunday–Saturday. Duties include shelf stocking and unpacking deliveries. Training is provided for powered material-handling equipment; no prior experience requirement was visible in the captured posting.",
+      "fit": "Relevant stock/shift procedures, customer service, cleanliness and food-safety routines. Do not claim powered-equipment experience.",
+      "url": "https://jobs.sobeyscareers.com/safeway/job/Winnipeg-Overnight-Grocery-Clerk-MB-R2HOT8/1303245100/"
+    },
+    {
+      "id": "best-06-loblaw-grocery-clerk-part-time-night-citywid",
+      "priority": 6,
+      "fitLabel": "Good fit; verify the exact store",
+      "sector": "Grocery / wholesale club",
+      "employer": "Loblaw",
+      "role": "Grocery Clerk Part Time Night (citywide careers search)",
+      "employerRole": "Loblaw — Grocery Clerk Part Time Night (citywide careers search)",
+      "status": "The official career search has indexed Winnipeg night-clerk vacancies. Confirm the exact listing, site and application status in the live portal.",
+      "location": "Winnipeg citywide; an indexed Wholesale Club listing is at 1725 Ellice Ave, Winnipeg. Confirm the address on the specific posting.",
+      "requirements": "Loblaw grocery-clerk postings state no previous experience is required and training is provided; shift hours and physical requirements vary by location.",
+      "fit": "Relevant POS, customer-service, order-coordination, stock-procedure and clean/safe-work experience.",
+      "url": "https://careers.loblaw.ca/jobs?location_name=Winnipeg%2C+MB%2C+Canada&location_type=2"
+    },
+    {
+      "id": "best-07-costco-any-position-application-pool-conside",
+      "priority": 7,
+      "fitLabel": "Good fit; application pool, not a vacancy",
+      "sector": "Wholesale retail / stocking",
+      "employer": "Costco",
+      "role": "Any Position application pool; consider Cashier Assistant or Stocker",
+      "employerRole": "Costco — Any Position application pool; consider Cashier Assistant or Stocker",
+      "status": "The location page says “Always Accepting Applications” for Any Position. This is a candidate pool, not proof of a specific immediate vacancy.",
+      "location": "4077 Portage Ave, Winnipeg, MB R3K 0W4",
+      "requirements": "Generic Cashier Assistant and Stocker role descriptions list no experience or license/certification requirement; high-school diploma/GED is preferred. Role schedules and physical demands vary.",
+      "fit": "Cashier Assistant aligns with POS/customer service; Stocker aligns with stock-procedure and team-operations experience. Select the 4077 Portage location in the application.",
+      "url": "https://cta.cadienttalent.com/index.jsp?deviceMode=desktop&LOCATION_ID=106181369038&locale=en_US&SEQ=locationDetails&applicationName=CostcoCanadaNonReqExtCanada&APPLYALLJOBS=true"
+    },
+    {
+      "id": "best-08-dollarama-store-associate-295-portage-store-",
+      "priority": 8,
+      "fitLabel": "Good fit; no specific vacancy confirmed",
+      "sector": "Discount retail",
+      "employer": "Dollarama",
+      "role": "Store Associate (295 Portage store careers route)",
+      "employerRole": "Dollarama — Store Associate (295 Portage store careers route)",
+      "status": "The store page provides a location and position filters but did not display a dated Store Associate vacancy when checked. Use it to check for a current opening; this is not a verified live job posting.",
+      "location": "295 Portage Ave, Winnipeg, MB R3B 2B4 (downtown); use the locator to check other city stores.",
+      "requirements": "The generic Store Associate page describes full- or part-time work, customer service, teamwork, shipments, stocking, register and cleanliness. Specific scheduling and requirements depend on the selected store.",
+      "fit": "Good match for customer assistance, POS work, order coordination, stock/cash procedures and restaurant-cleanliness routines.",
+      "url": "https://www.dollarama.com/en-CA/careers/locations/mb/winnipeg-295-portage-ave/"
+    },
+    {
+      "id": "best-09-joe-s-commercial-cleaning-services-cleaner-j",
+      "priority": 9,
+      "fitLabel": "Strong fit; status to confirm",
+      "sector": "Cleaning / janitorial",
+      "employer": "Joe’s Commercial Cleaning Services",
+      "role": "Cleaner (Job Bank 49947508)",
+      "employerRole": "Joe’s Commercial Cleaning Services — Cleaner (Job Bank 49947508)",
+      "status": "Job Bank page showed Direct Apply; the listing was posted 2026-07-22 and no closing date was captured. Confirm it is still open before applying.",
+      "location": "1043 Pacific Ave, Winnipeg, MB R3E 1G5",
+      "requirements": "Full-time; $17/hr; no experience required (will train); no degree/certificate required. Duties include floor care, dusting, vacuuming, washroom/elevator cleaning and waste removal. Bending, crouching and kneeling are listed.",
+      "fit": "Entry-level cleaning opportunity. Restaurant cleanliness and food-safety procedures are relevant transferable experience; do not claim commercial-cleaning experience.",
+      "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/49947508"
+    },
+    {
+      "id": "best-10-sandman-hotel-group-housekeeping-room-attend",
+      "priority": 10,
+      "fitLabel": "Good fit; confirm employer/site",
+      "sector": "Hotel housekeeping",
+      "employer": "Sandman Hotel Group",
+      "role": "Housekeeping Room Attendant",
+      "employerRole": "Sandman Hotel Group — Housekeeping Room Attendant",
+      "status": "A recent third-party job listing showed an application route; check the employer’s careers page for the live requisition and shifts.",
+      "location": "Sandman Hotel & Suites Winnipeg Airport, 1760 Sargent Ave, Winnipeg, MB R3H 0C7 (confirm the property for the active ad).",
+      "requirements": "Current listing describes one-on-one training and no education or prior experience requirement. Work includes room cleaning, linens/laundry and reporting maintenance/safety issues; WHMIS is an asset. Physical requirements and schedule should be checked on the live ad.",
+      "fit": "Restaurant cleanliness and customer-service experience transfer. No hotel room-turnover or commercial-housekeeping experience is claimed.",
+      "url": "https://northland.ca/careers/"
+    },
+    {
+      "id": "best-11-gdi-services-room-attendant-hotel-housekeepi",
+      "priority": 11,
+      "fitLabel": "Good fit; verify ad and site",
+      "sector": "Cleaning / janitorial",
+      "employer": "GDI Services",
+      "role": "Room Attendant / Hotel Housekeeping",
+      "employerRole": "GDI Services — Room Attendant / Hotel Housekeeping",
+      "status": "Third-party listing says a Winnipeg room-attendant role was recently posted. Confirm the live posting and property with GDI before applying.",
+      "location": "Winnipeg hotel client site; exact property is not identified in the captured listing.",
+      "requirements": "Listing says prior hotel-housekeeping experience is not required; English communication, standing/bending, lifting/pushing/pulling up to 30 lb, and a criminal record check are listed. Shift pattern varies by ad.",
+      "fit": "Relevant restaurant cleanliness and service background; no hotel room-turnover experience is claimed.",
+      "url": "https://www.ziprecruiter.com/c/GDI-Services-(Canada)-LP/Job/Housekeeping/-in-Winnipeg,MB?jid=e15449cda5755fb3"
+    },
+    {
+      "id": "best-12-clarion-hotel-suites-winnipeg-front-desk-age",
+      "priority": 12,
+      "fitLabel": "Good fit; employer says currently hiring, confirm openings",
+      "sector": "Hotel guest services / housekeeping",
+      "employer": "Clarion Hotel & Suites Winnipeg",
+      "role": "Front Desk Agent, Night Auditor, Housekeeping Attendant",
+      "employerRole": "Clarion Hotel & Suites Winnipeg — Front Desk Agent, Night Auditor, Housekeeping Attendant",
+      "status": "Official careers page says it is currently hiring across front-line and housekeeping roles, but does not show dated requisitions. Contact the hotel to confirm each opening before applying.",
+      "location": "1445 Portage Ave, Winnipeg, MB R3G 3P4",
+      "requirements": "The careers page mentions training for advancement and flexible schedules; role-specific experience and availability requirements are not stated.",
+      "fit": "Restaurant customer-service experience supports guest-service applications; cleanliness procedures support housekeeping inquiries. Ask about property systems and training.",
+      "url": "https://www.hotelclarionwinnipeg.com/career-opportunities.html"
+    },
+    {
+      "id": "best-13-hampton-inn-by-hilton-downtown-winnipeg-hote",
+      "priority": 13,
+      "fitLabel": "Stretch; experience listed",
+      "sector": "Hotel guest services",
+      "employer": "Hampton Inn by Hilton Downtown Winnipeg",
+      "role": "Hotel Night Auditor (Job Bank 50365958)",
+      "employerRole": "Hampton Inn by Hilton Downtown Winnipeg — Hotel Night Auditor (Job Bank 50365958)",
+      "status": "Job Bank page showed a Direct Apply option; posted 2026-09-25 and modified 2026-10-09. Recheck the live page before applying.",
+      "location": "Downtown Winnipeg, MB R3C 0N9",
+      "requirements": "Part-time, 16–24 hours/week, 11:00 p.m.–7:00 a.m.; $16.75/hr in the posting. Experience: 1 to less than 7 months. Duties include guest check-in/out, complaints, reservations, cash balancing and reports.",
+      "fit": "Relevant cashier/POS, customer concern and cash-procedure experience; hotel reservation and night-audit systems are not claimed. Treat as a stretch role.",
+      "url": "https://www.on.jobbank.gc.ca/jobsearch/jobposting/50365958"
+    },
+    {
+      "id": "best-14-equans-light-duty-cleaner-winnipeg-richardso",
+      "priority": 14,
+      "fitLabel": "Conditional fit; clearance and schedule",
+      "sector": "Cleaning / airport facilities",
+      "employer": "Equans",
+      "role": "Light Duty Cleaner, Winnipeg Richardson International Airport",
+      "employerRole": "Equans — Light Duty Cleaner, Winnipeg Richardson International Airport",
+      "status": "Third-party application listing surfaced; posting date and live status were not confirmed. Check requirements and current availability first.",
+      "location": "Winnipeg Richardson International Airport, 1970 Wellington Ave, Winnipeg, MB R3H 0E3",
+      "requirements": "Listing says applicants must be able to obtain Transport Canada security clearance and a Restricted Area Identity Card (RAIC); WHMIS is listed. Confirm full role requirements with employer.",
+      "fit": "Restaurant cleanliness/safety routines transfer, but airport clearance and shift requirements must be considered. No airport clearance or WHMIS certificate is claimed.",
+      "url": "https://emplois.ca.indeed.com/viewjob?jk=9c655bcef6bce696"
+    }
+  ],
+  "monitor": [
+    {
+      "id": "monitor-01-j-gill-maintenance-company-cleaner-job-bank-",
+      "sector": "Cleaning / janitorial",
+      "employer": "J. GILL MAINTENANCE COMPANY",
+      "role": "Cleaner (Job Bank 50024382)",
+      "employerRole": "J. GILL MAINTENANCE COMPANY — Cleaner (Job Bank 50024382)",
+      "status": "Status uncertain: Job Bank displayed Direct Apply and no-experience training language, but a third-party board reported an October 5, 2026 closing date. Do not treat as open until the official page is checked.",
+      "location": "Winnipeg, MB R3Y 0M5; a street worksite address was not shown in the captured Job Bank text.",
+      "requirements": "Job Bank listing: no experience (will train); $18/hr; full-time, 40–44 hours/week; two vacancies. Closing-date conflict requires verification.",
+      "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50024382"
+    },
+    {
+      "id": "monitor-02-federated-co-operatives-limited-warehouse-or",
+      "sector": "Warehouse / distribution",
+      "employer": "Federated Co-operatives Limited",
+      "role": "Warehouse Order Picker (Winnipeg Distribution Centre)",
+      "employerRole": "Federated Co-operatives Limited — Warehouse Order Picker (Winnipeg Distribution Centre)",
+      "status": "Job-board searches surfaced a Winnipeg listing, but the official FCL current-opportunities page checked did not show this Winnipeg role. Monitor or contact FCL; do not treat as a verified opening.",
+      "location": "Winnipeg Distribution Centre; confirm the exact worksite address in any live posting.",
+      "requirements": "Search-result description mentions pallet-jack/headset order picking, repeated lifting up to 50 lb, freezer work, evening/weekend shifts and two weeks of weekday training. Confirm all details on the employer’s live posting.",
+      "url": "https://www.fcl.crs/careers/current-opportunities/"
+    },
+    {
+      "id": "monitor-03-ups-warehouse-worker-package-handler-winnipe",
+      "sector": "Warehouse / package handling",
+      "employer": "UPS",
+      "role": "Warehouse Worker / Package Handler (Winnipeg hub)",
+      "employerRole": "UPS — Warehouse Worker / Package Handler (Winnipeg hub)",
+      "status": "Employer careers pages describe these roles, but no specific Winnipeg opening was confirmed in the current search. Use the location filter or set an alert.",
+      "location": "Winnipeg hub; a prior UPS posting identifies the R3H 0R3 area. Confirm the current facility address in the active requisition.",
+      "requirements": "Warehouse roles are physical, hands-on shifts; schedules may be early morning, day, evening or overnight. Current vacancy requirements vary; read the posting before applying.",
+      "url": "https://www.jobs-ups.com/ca/en/hourly-roles"
+    },
+    {
+      "id": "monitor-04-dollarama-store-associate-at-295-portage-emp",
+      "sector": "Retail / discount",
+      "employer": "Dollarama",
+      "role": "Store Associate at 295 Portage (employer location page)",
+      "employerRole": "Dollarama — Store Associate at 295 Portage (employer location page)",
+      "status": "The location page showed position filters but no dated Store Associate vacancy when checked. Retain as an employer/location route, not an open posting.",
+      "location": "295 Portage Ave, Winnipeg, MB R3B 2B4; other city locations are available via the store locator.",
+      "requirements": "Generic Store Associate description: customer service, teamwork, unloading shipments, stocking, cash register and cleanliness. Check the specific store posting for schedule and qualifications.",
+      "url": "https://www.dollarama.com/en-CA/careers/locations/mb/winnipeg-295-portage-ave/"
+    },
+    {
+      "id": "monitor-05-bison-janitorial-commercial-cleaner-employer",
+      "sector": "Cleaning / janitorial",
+      "employer": "Bison Janitorial",
+      "role": "Commercial Cleaner (employer lead)",
+      "employerRole": "Bison Janitorial — Commercial Cleaner (employer lead)",
+      "status": "General employment page available; specific job ads vary by site and may have requirements that do not match an entry-level candidate.",
+      "location": "Employer office: 1180 Springfield Rd, Winnipeg; client work sites vary.",
+      "requirements": "A captured ad required one year of commercial-cleaning experience plus a valid driver’s licence and own vehicle for that assignment. Check each site-specific posting before applying.",
+      "url": "https://www.bisonjanitorial.ca/employment/"
+    },
+    {
+      "id": "monitor-06-red-river-co-op-food-store-clerk-cashier-mon",
+      "sector": "Grocery / supermarket",
+      "employer": "Red River Co-op",
+      "role": "Food Store Clerk/Cashier (monitor)",
+      "employerRole": "Red River Co-op — Food Store Clerk/Cashier (monitor)",
+      "status": "No current specific Winnipeg clerk vacancy was verified in this search. Monitor the live careers page; an earlier St. Norbert clerk posting is no longer available.",
+      "location": "Citywide stores include Grant Park (1120 Grant Ave), Seasons (755 Sterling Lyon Pkwy), Southdale (77 Vermillion Rd), St. Norbert (3477 Pembina Hwy) and St. Vital (850 Dakota St).",
+      "requirements": "A prior listing said grocery experience was preferred but not required; that requirement applies only to that closed posting, not any future vacancy.",
+      "url": "https://www.redriverco-op.crs/sites/redriver/careers/"
+    },
+    {
+      "id": "monitor-07-fedex-package-handler-non-driver-winnipeg-fa",
+      "sector": "Retail / warehouse",
+      "employer": "FedEx",
+      "role": "Package Handler / Non-Driver (Winnipeg facilities)",
+      "employerRole": "FedEx — Package Handler / Non-Driver (Winnipeg facilities)",
+      "status": "Search results surfaced seasonal package-handler ads, but the live FedEx Manitoba careers search checked did not show a Winnipeg package-handler role. Monitor the official search; do not treat as open.",
+      "location": "FedEx facilities listed in Winnipeg include 365 Black Diamond Blvd and 1950 Sargent Ave; verify the site in the current requisition.",
+      "requirements": "Package-handler postings commonly include freight sorting, scanning and lifting; exact hours, season and lift limits vary by requisition.",
+      "url": "https://careers.fedex.com/jobs?filter%5Bcountry%5D%5B0%5D=Canada&filter%5Bstate%5D%5B0%5D=Manitoba"
+    }
+  ],
+  "locations": [
+    {
+      "id": "location-01-walmart",
+      "employer": "Walmart",
+      "sector": "Retail / grocery",
+      "location": "1001 Empress St (Polo Park area), Winnipeg, MB R3G 3P8",
+      "route": "Use the live citywide job search",
+      "notes": "Exact current roles vary by store.",
+      "url": "https://careers.walmart.ca/search-jobs/Winnipeg%2C%20MB/4853/4/6252001-6091530-6182894/3"
+    },
+    {
+      "id": "location-02-walmart",
+      "employer": "Walmart",
+      "sector": "Retail / grocery",
+      "location": "3655 Portage Ave (Unicity), Winnipeg, MB R3K 2G6",
+      "route": "Stocking 1 Team Associate posting",
+      "notes": "Official listing captured for this location.",
+      "url": "https://careers.walmart.ca/job/winnipeg/can-stocking-1-team-associate/4853/100415092048"
+    },
+    {
+      "id": "location-03-walmart",
+      "employer": "Walmart",
+      "sector": "Retail / grocery",
+      "location": "1665 Kenaston Blvd, Winnipeg, MB R3P 2M4",
+      "route": "Deli Bakery Team Associate posting",
+      "notes": "Official listing captured for this location.",
+      "url": "https://careers.walmart.ca/job/winnipeg/can-deli-bakery-team-associate/4853/101503515168"
+    },
+    {
+      "id": "location-04-walmart",
+      "employer": "Walmart",
+      "sector": "Retail / grocery",
+      "location": "2370 McPhillips St, Winnipeg, MB R2V 4J6",
+      "route": "Use the live citywide job search",
+      "notes": "Confirm any posting and exact location before applying.",
+      "url": "https://careers.walmart.ca/search-jobs/Winnipeg%2C%20MB/4853/4/6252001-6091530-6182894/3"
+    },
+    {
+      "id": "location-05-walmart",
+      "employer": "Walmart",
+      "sector": "Retail / grocery",
+      "location": "1576 Regent Ave W, Winnipeg, MB R2C 3B4",
+      "route": "Use the live citywide job search",
+      "notes": "Confirm any posting and exact location before applying.",
+      "url": "https://careers.walmart.ca/search-jobs/Winnipeg%2C%20MB/4853/4/6252001-6091530-6182894/3"
+    },
+    {
+      "id": "location-06-walmart",
+      "employer": "Walmart",
+      "sector": "Retail / grocery",
+      "location": "1000 Taylor Ave, Winnipeg, MB R3M 1T6",
+      "route": "Use the live citywide job search",
+      "notes": "Confirm any posting and exact location before applying.",
+      "url": "https://careers.walmart.ca/search-jobs/Winnipeg%2C%20MB/4853/4/6252001-6091530-6182894/3"
+    },
+    {
+      "id": "location-07-dollarama",
+      "employer": "Dollarama",
+      "sector": "Discount retail",
+      "location": "295 Portage Ave, Winnipeg, MB R3B 2B4",
+      "route": "Store-specific careers/location page",
+      "notes": "No dated vacancy appeared on the selected-store page during the check. Generic Store Associate role: customer service, stocking, register and cleanliness.",
+      "url": "https://www.dollarama.com/en-CA/careers/locations/mb/winnipeg-295-portage-ave/"
+    },
+    {
+      "id": "location-08-dollarama",
+      "employer": "Dollarama",
+      "sector": "Discount retail",
+      "location": "1596 Ness Ave, Winnipeg, MB R3J 3W6",
+      "route": "Use store locator and careers page",
+      "notes": "Check current store-specific openings; not a confirmed vacancy.",
+      "url": "https://www.dollarama.com/en-CA/corp/careers/store-associate"
+    },
+    {
+      "id": "location-09-costco",
+      "employer": "Costco",
+      "sector": "Wholesale retail",
+      "location": "4077 Portage Ave, Winnipeg, MB R3K 0W4",
+      "route": "Location-specific Any Position application pool",
+      "notes": "“Always Accepting Applications” pool; not a specific immediate vacancy.",
+      "url": "https://cta.cadienttalent.com/index.jsp?deviceMode=desktop&LOCATION_ID=106181369038&locale=en_US&SEQ=locationDetails&applicationName=CostcoCanadaNonReqExtCanada&APPLYALLJOBS=true"
+    },
+    {
+      "id": "location-10-costco-business-centre",
+      "employer": "Costco Business Centre",
+      "sector": "Wholesale / warehouse",
+      "location": "1315 St James St, Winnipeg, MB R3H 0K9",
+      "route": "Costco location page",
+      "notes": "This is the Business Centre; the relocated Costco warehouse is at 4077 Portage Ave.",
+      "url": "https://www.costco.ca/warehouse-locations/winnipeg-st-james-business-centre-560.html"
+    },
+    {
+      "id": "location-11-save-on-foods",
+      "employer": "Save-On-Foods",
+      "sector": "Grocery",
+      "location": "Northgate Mall, 1399 McPhillips St, Winnipeg, MB R2V 3C4",
+      "route": "Grocery Clerk (Northgate) posting",
+      "notes": "Official application flow accessible; verify live status.",
+      "url": "https://pfg.wd3.myworkdayjobs.com/en-US/saveonfoodscareers/job/Northgate---Winnipeg-MB/Grocery-Clerk_R-00041940/apply/autofillWithResume"
+    },
+    {
+      "id": "location-12-safeway",
+      "employer": "Safeway",
+      "sector": "Grocery / overnight stocking",
+      "location": "Marion & Braemar, 285 Marion St, Winnipeg, MB R2H 0T8",
+      "route": "Overnight Grocery Clerk, requisition 190417",
+      "notes": "Official listing surfaced; recheck status and schedule.",
+      "url": "https://jobs.sobeyscareers.com/safeway/job/Winnipeg-Overnight-Grocery-Clerk-MB-R2HOT8/1303245100/"
+    },
+    {
+      "id": "location-13-wholesale-club-loblaw",
+      "employer": "Wholesale Club (Loblaw)",
+      "sector": "Grocery / wholesale",
+      "location": "1725 Ellice Ave, Winnipeg",
+      "route": "Use Loblaw live city search",
+      "notes": "An indexed night-clerk listing showed this site; confirm exact active vacancy and address in the portal.",
+      "url": "https://careers.loblaw.ca/jobs?location_name=Winnipeg%2C+MB%2C+Canada&location_type=2"
+    },
+    {
+      "id": "location-14-loblaw-winnipeg-distribu",
+      "employer": "Loblaw Winnipeg Distribution Centre",
+      "sector": "Warehouse / distribution",
+      "location": "1263 Pacific Ave, Winnipeg, MB R3E 2T4",
+      "route": "Warehouse Person / Part-Time Warehouse Assembler posting",
+      "notes": "Official career page describes an existing vacancy; recheck. Paid pallet-jack training and cold/freezer-area work are noted.",
+      "url": "https://careers.loblaw.ca/warehouse-person/job/PAF-LCL-11F703A4-272B-49D3-AB5D-D48E8AC1B292_7634_1767625202_0"
+    },
+    {
+      "id": "location-15-red-river-co-op",
+      "employer": "Red River Co-op",
+      "sector": "Grocery",
+      "location": "Grant Park — 1120 Grant Ave; Seasons — 755 Sterling Lyon Pkwy; Southdale — 77 Vermillion Rd; St Norbert — 3477 Pembina Hwy; St Vital — 850 Dakota St",
+      "route": "Red River Co-op careers",
+      "notes": "Monitor for new store-clerk/cashier roles; the earlier listing is no longer available.",
+      "url": "https://www.redriverco-op.crs/sites/redriver/careers/"
+    },
+    {
+      "id": "location-16-federated-co-operatives-",
+      "employer": "Federated Co-operatives Limited",
+      "sector": "Warehouse / distribution",
+      "location": "Winnipeg Distribution Centre; confirm street address in a live listing",
+      "route": "FCL current opportunities",
+      "notes": "A job-board lead surfaced, but the official current-opportunities page did not list the Winnipeg Warehouse Order Picker role during the check.",
+      "url": "https://www.fcl.crs/careers/current-opportunities/"
+    },
+    {
+      "id": "location-17-ups",
+      "employer": "UPS",
+      "sector": "Warehouse / package handling",
+      "location": "Winnipeg hub; prior listing identifies R3H 0R3 area (confirm current site)",
+      "route": "UPS hourly roles / job alerts",
+      "notes": "No specific Winnipeg opening confirmed; roles can have early, evening or overnight shifts.",
+      "url": "https://www.jobs-ups.com/ca/en/hourly-roles"
+    },
+    {
+      "id": "location-18-fedex",
+      "employer": "FedEx",
+      "sector": "Package handling / logistics",
+      "location": "365 Black Diamond Blvd and 1950 Sargent Ave, Winnipeg",
+      "route": "FedEx Manitoba job search",
+      "notes": "No Winnipeg package-handler opening appeared in the live Manitoba search; monitor.",
+      "url": "https://careers.fedex.com/jobs?filter%5Bcountry%5D%5B0%5D=Canada&filter%5Bstate%5D%5B0%5D=Manitoba"
+    },
+    {
+      "id": "location-19-joe-s-commercial-cleanin",
+      "employer": "Joe’s Commercial Cleaning Services",
+      "sector": "Cleaning / janitorial",
+      "location": "1043 Pacific Ave, Winnipeg, MB R3E 1G5",
+      "route": "Job Bank Cleaner posting",
+      "notes": "Job Bank page showed Direct Apply and says no experience (will train); verify closing status.",
+      "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/49947508"
+    },
+    {
+      "id": "location-20-equans",
+      "employer": "Equans",
+      "sector": "Cleaning / airport facilities",
+      "location": "Winnipeg Richardson International Airport, 1970 Wellington Ave, Winnipeg, MB R3H 0E3",
+      "route": "Light Duty Cleaner listing",
+      "notes": "Third-party listing; airport clearance/RAIC requirements apply. Check current availability.",
+      "url": "https://emplois.ca.indeed.com/viewjob?jk=9c655bcef6bce696"
+    },
+    {
+      "id": "location-21-bison-janitorial",
+      "employer": "Bison Janitorial",
+      "sector": "Cleaning / janitorial",
+      "location": "1180 Springfield Rd, Winnipeg; work sites vary",
+      "route": "Employment page",
+      "notes": "Some specific sites require a vehicle/licence and commercial-cleaning experience; assess each ad.",
+      "url": "https://www.bisonjanitorial.ca/employment/"
+    },
+    {
+      "id": "location-22-gdi-services",
+      "employer": "GDI Services",
+      "sector": "Hotel housekeeping / cleaning",
+      "location": "Winnipeg client hotel/site; exact property varies",
+      "route": "Room Attendant listing",
+      "notes": "Third-party ad says prior hotel housekeeping is not required; confirm property, shifts and current status.",
+      "url": "https://www.ziprecruiter.com/c/GDI-Services-(Canada)-LP/Job/Housekeeping/-in-Winnipeg,MB?jid=e15449cda5755fb3"
+    },
+    {
+      "id": "location-23-sandman-hotel-group",
+      "employer": "Sandman Hotel Group",
+      "sector": "Hotel housekeeping",
+      "location": "Sandman Hotel & Suites Winnipeg Airport, 1760 Sargent Ave, Winnipeg, MB R3H 0C7",
+      "route": "Northland/Sandman careers",
+      "notes": "Third-party listing describes entry-level room-attendant training; verify live requisition with employer.",
+      "url": "https://northland.ca/careers/"
+    },
+    {
+      "id": "location-24-hampton-inn-by-hilton-do",
+      "employer": "Hampton Inn by Hilton Downtown Winnipeg",
+      "sector": "Hotel / guest services",
+      "location": "Downtown Winnipeg; Job Bank posting location R3C 0N9",
+      "route": "Job Bank Night Auditor posting 50365958",
+      "notes": "Part-time night-audit posting; the address and current status should be confirmed on the live posting.",
+      "url": "https://www.on.jobbank.gc.ca/jobsearch/jobposting/50365958"
+    },
+    {
+      "id": "location-25-clarion-hotel-suites-win",
+      "employer": "Clarion Hotel & Suites Winnipeg",
+      "sector": "Hotel / guest services",
+      "location": "1445 Portage Ave, Winnipeg, MB R3G 3P4",
+      "route": "Official careers page / resume email",
+      "notes": "Official page says front-line and housekeeping teams are hiring; no dated requisitions. Confirm openings with hotel.",
+      "url": "https://www.hotelclarionwinnipeg.com/career-opportunities.html"
+    },
+    {
+      "id": "location-26-bee-clean-building-maint",
+      "employer": "Bee-Clean Building Maintenance",
+      "sector": "Cleaning / janitorial",
+      "location": "Winnipeg sites vary; advertised roles have included St. Vital Centre and other city sites",
+      "route": "Careers page",
+      "notes": "Monitor for cleaner/helper roles; advertised supervisory/charge-hand roles may require experience.",
+      "url": "https://bee-clean.com/careers/"
+    }
+  ]
+}
